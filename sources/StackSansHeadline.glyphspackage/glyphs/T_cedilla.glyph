@@ -12,11 +12,11 @@ ref = T;
 },
 {
 alignment = -1;
-pos = (200,0);
+pos = (213,0);
 ref = cedillacomb;
 }
 );
-width = 542;
+width = 572;
 },
 {
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
@@ -26,11 +26,11 @@ ref = T;
 },
 {
 alignment = -1;
-pos = (169,0);
+pos = (181,0);
 ref = cedillacomb;
 }
 );
-width = 590;
+width = 621;
 }
 );
 unicode = 354;

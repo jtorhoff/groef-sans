@@ -11,7 +11,7 @@ pos = (0,78);
 ref = braceleft;
 }
 );
-width = 340;
+width = 364;
 },
 {
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
@@ -21,7 +21,7 @@ pos = (0,78);
 ref = braceleft;
 }
 );
-width = 331;
+width = 355;
 }
 );
 metricRight = "=braceleft";

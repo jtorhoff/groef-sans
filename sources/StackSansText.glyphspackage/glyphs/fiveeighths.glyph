@@ -7,35 +7,37 @@ layers = (
 layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
 shapes = (
 {
+pos = (8,0);
 ref = five.numr;
 },
 {
-pos = (316,0);
+pos = (332,0);
 ref = fraction;
 },
 {
-pos = (423,0);
+pos = (442,0);
 ref = eight.dnom;
 }
 );
-width = 758;
+width = 793;
 },
 {
 layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
 shapes = (
 {
+pos = (8,0);
 ref = five.numr;
 },
 {
-pos = (316,0);
+pos = (332,0);
 ref = fraction;
 },
 {
-pos = (432,0);
+pos = (451,0);
 ref = eight.dnom;
 }
 );
-width = 777;
+width = 812;
 }
 );
 unicode = 8541;

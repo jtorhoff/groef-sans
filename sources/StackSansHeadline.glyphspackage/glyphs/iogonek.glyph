@@ -10,15 +10,15 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (18,0);
+pos = (26,0);
 ref = dotaccentcomb;
 },
 {
-pos = (-65,0);
+pos = (-59,0);
 ref = ogonekcomb;
 }
 );
-width = 170;
+width = 190;
 },
 {
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
@@ -27,15 +27,15 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (38,0);
+pos = (47,0);
 ref = dotaccentcomb;
 },
 {
-pos = (-11,0);
+pos = (-3,0);
 ref = ogonekcomb;
 }
 );
-width = 227;
+width = 249;
 }
 );
 unicode = 303;

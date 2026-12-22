@@ -6,35 +6,37 @@ layers = (
 layerId = "A0F3C0B3-6058-4691-93DD-C4034CAB0732";
 shapes = (
 {
+pos = (8,0);
 ref = three.numr;
 },
 {
-pos = (302,0);
+pos = (318,0);
 ref = fraction;
 },
 {
-pos = (390,0);
+pos = (408,0);
 ref = four.dnom;
 }
 );
-width = 674;
+width = 707;
 },
 {
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
 shapes = (
 {
+pos = (8,0);
 ref = three.numr;
 },
 {
-pos = (294,0);
+pos = (309,0);
 ref = fraction;
 },
 {
-pos = (430,0);
+pos = (449,0);
 ref = four.dnom;
 }
 );
-width = 722;
+width = 756;
 }
 );
 unicode = 190;

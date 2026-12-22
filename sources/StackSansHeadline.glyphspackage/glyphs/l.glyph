@@ -8,19 +8,19 @@ layers = (
 anchors = (
 {
 name = bottom;
-pos = (114,0);
+pos = (125,0);
 },
 {
 name = center;
-pos = (114,280);
+pos = (125,280);
 },
 {
 name = top;
-pos = (100,750);
+pos = (110,750);
 },
 {
 name = topright;
-pos = (205,750);
+pos = (218,750);
 }
 );
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
@@ -28,32 +28,32 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(42,0,l),
-(185,0,l),
-(185,750,l),
-(42,750,l)
+(53,0,l),
+(196,0,l),
+(196,750,l),
+(53,750,l)
 );
 }
 );
-width = 227;
+width = 249;
 },
 {
 anchors = (
 {
 name = bottom;
-pos = (86,0);
+pos = (96,0);
 },
 {
 name = center;
-pos = (86,280);
+pos = (96,280);
 },
 {
 name = top;
-pos = (86,750);
+pos = (96,750);
 },
 {
 name = topright;
-pos = (143,750);
+pos = (155,750);
 }
 );
 layerId = "A0F3C0B3-6058-4691-93DD-C4034CAB0732";
@@ -61,14 +61,14 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(48,0,l),
-(122,0,l),
-(122,750,l),
-(48,750,l)
+(58,0,l),
+(132,0,l),
+(132,750,l),
+(58,750,l)
 );
 }
 );
-width = 170;
+width = 190;
 }
 );
 unicode = 108;

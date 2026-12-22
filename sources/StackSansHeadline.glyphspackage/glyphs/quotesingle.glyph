@@ -12,7 +12,7 @@ pos = (0,597);
 ref = comma;
 }
 );
-width = 202;
+width = 223;
 },
 {
 layerId = "A0F3C0B3-6058-4691-93DD-C4034CAB0732";
@@ -22,7 +22,7 @@ pos = (0,657);
 ref = comma;
 }
 );
-width = 157;
+width = 177;
 }
 );
 unicode = 39;

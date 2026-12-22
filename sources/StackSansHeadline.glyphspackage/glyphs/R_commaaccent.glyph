@@ -11,11 +11,11 @@ shapes = (
 ref = R;
 },
 {
-pos = (225,0);
+pos = (239,0);
 ref = commaaccentcomb;
 }
 );
-width = 615;
+width = 646;
 },
 {
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
@@ -24,11 +24,11 @@ shapes = (
 ref = R;
 },
 {
-pos = (200,0);
+pos = (213,0);
 ref = commaaccentcomb;
 }
 );
-width = 610;
+width = 641;
 }
 );
 unicode = 342;

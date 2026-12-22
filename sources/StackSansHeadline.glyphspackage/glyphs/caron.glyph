@@ -6,19 +6,21 @@ layers = (
 layerId = "A0F3C0B3-6058-4691-93DD-C4034CAB0732";
 shapes = (
 {
+pos = (8,0);
 ref = caroncomb;
 }
 );
-width = 260;
+width = 282;
 },
 {
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
 shapes = (
 {
+pos = (8,0);
 ref = caroncomb;
 }
 );
-width = 335;
+width = 359;
 }
 );
 unicode = 711;

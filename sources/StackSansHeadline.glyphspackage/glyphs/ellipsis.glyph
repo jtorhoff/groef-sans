@@ -8,35 +8,35 @@ layers = (
 layerId = "A0F3C0B3-6058-4691-93DD-C4034CAB0732";
 shapes = (
 {
-pos = (180,0);
+pos = (200,0);
 ref = period;
 },
 {
-pos = (361,0);
+pos = (402,0);
 ref = period;
 },
 {
 ref = period;
 }
 );
-width = 512;
+width = 573;
 },
 {
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
 shapes = (
 {
-pos = (209,0);
+pos = (230,0);
 ref = period;
 },
 {
-pos = (418,0);
+pos = (460,0);
 ref = period;
 },
 {
 ref = period;
 }
 );
-width = 620;
+width = 684;
 }
 );
 metricLeft = period;
