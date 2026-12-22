@@ -13,8 +13,4 @@ log() { echo -e "\n➡️  $1\n"; }
 log "Building Stack Sans Text..."
 gftools builder sources/config-text.yaml
 
-# --- Build Headline ---
-log "Building Stack Sans Headline..."
-gftools builder sources/config-headline.yaml
-
 log "✅ All builds complete!"
