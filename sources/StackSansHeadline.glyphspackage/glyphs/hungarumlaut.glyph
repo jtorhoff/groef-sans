@@ -9,7 +9,7 @@ shapes = (
 ref = hungarumlautcomb;
 }
 );
-width = 318;
+width = 302;
 },
 {
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
@@ -18,7 +18,7 @@ shapes = (
 ref = hungarumlautcomb;
 }
 );
-width = 404;
+width = 384;
 }
 );
 unicode = 733;

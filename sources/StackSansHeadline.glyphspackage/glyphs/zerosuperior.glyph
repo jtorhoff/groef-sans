@@ -10,7 +10,7 @@ pos = (0,350);
 ref = zero.dnom;
 }
 );
-width = 361;
+width = 343;
 },
 {
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
@@ -20,7 +20,7 @@ pos = (0,350);
 ref = zero.dnom;
 }
 );
-width = 351;
+width = 333;
 }
 );
 metricRight = zero.dnom;

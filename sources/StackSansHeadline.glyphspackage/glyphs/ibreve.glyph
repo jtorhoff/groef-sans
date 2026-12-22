@@ -10,11 +10,11 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (-33,0);
+pos = (-31,0);
 ref = brevecomb.narrow;
 }
 );
-width = 179;
+width = 170;
 },
 {
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
@@ -23,11 +23,11 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (-45,0);
+pos = (-43,0);
 ref = brevecomb.narrow;
 }
 );
-width = 239;
+width = 227;
 }
 );
 unicode = 301;

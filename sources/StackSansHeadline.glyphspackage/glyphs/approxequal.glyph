@@ -15,7 +15,7 @@ pos = (0,151);
 ref = asciitilde;
 }
 );
-width = 544;
+width = 517;
 },
 {
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
@@ -29,7 +29,7 @@ pos = (0,125);
 ref = asciitilde;
 }
 );
-width = 584;
+width = 555;
 }
 );
 metricRight = "=hyphen";

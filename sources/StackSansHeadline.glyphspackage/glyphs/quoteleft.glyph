@@ -9,22 +9,22 @@ layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
 shapes = (
 {
 angle = 180;
-pos = (213,652);
+pos = (202,652);
 ref = comma;
 }
 );
-width = 213;
+width = 202;
 },
 {
 layerId = "A0F3C0B3-6058-4691-93DD-C4034CAB0732";
 shapes = (
 {
 angle = 180;
-pos = (165,695);
+pos = (157,695);
 ref = comma;
 }
 );
-width = 165;
+width = 157;
 }
 );
 unicode = 8216;

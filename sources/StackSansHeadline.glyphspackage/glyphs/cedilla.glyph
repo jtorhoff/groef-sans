@@ -9,7 +9,7 @@ shapes = (
 ref = cedillacomb;
 }
 );
-width = 258;
+width = 245;
 },
 {
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
@@ -18,7 +18,7 @@ shapes = (
 ref = cedillacomb;
 }
 );
-width = 304;
+width = 289;
 }
 );
 unicode = 184;

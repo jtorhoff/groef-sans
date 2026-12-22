@@ -6,43 +6,43 @@ layers = (
 anchors = (
 {
 name = _top;
-pos = (83,560);
+pos = (79,560);
 },
 {
 name = top;
-pos = (83,821);
+pos = (79,821);
 }
 );
 layerId = "A0F3C0B3-6058-4691-93DD-C4034CAB0732";
 shapes = (
 {
 angle = 180;
-pos = (165,582);
+pos = (157,582);
 ref = commaaccentcomb;
 }
 );
-width = 165;
+width = 157;
 },
 {
 anchors = (
 {
 name = _top;
-pos = (107,538);
+pos = (102,538);
 },
 {
 name = top;
-pos = (107,864);
+pos = (102,864);
 }
 );
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
 shapes = (
 {
 angle = 180;
-pos = (212,550);
+pos = (201,550);
 ref = commaaccentcomb;
 }
 );
-width = 213;
+width = 202;
 },
 {
 anchors = (

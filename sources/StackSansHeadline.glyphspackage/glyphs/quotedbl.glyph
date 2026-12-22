@@ -8,7 +8,7 @@ layers = (
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
 shapes = (
 {
-pos = (193,597);
+pos = (183,597);
 ref = comma;
 },
 {
@@ -16,13 +16,13 @@ pos = (0,597);
 ref = comma;
 }
 );
-width = 406;
+width = 386;
 },
 {
 layerId = "A0F3C0B3-6058-4691-93DD-C4034CAB0732";
 shapes = (
 {
-pos = (125,657);
+pos = (119,657);
 ref = comma;
 },
 {
@@ -30,7 +30,7 @@ pos = (0,657);
 ref = comma;
 }
 );
-width = 290;
+width = 276;
 }
 );
 unicode = 34;

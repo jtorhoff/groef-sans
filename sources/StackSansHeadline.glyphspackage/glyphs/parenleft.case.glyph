@@ -12,7 +12,7 @@ pos = (0,77);
 ref = parenleft;
 }
 );
-width = 242;
+width = 230;
 },
 {
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
@@ -22,7 +22,7 @@ pos = (0,77);
 ref = parenleft;
 }
 );
-width = 264;
+width = 251;
 }
 );
 }

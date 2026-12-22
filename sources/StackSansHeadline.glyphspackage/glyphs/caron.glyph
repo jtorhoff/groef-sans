@@ -9,7 +9,7 @@ shapes = (
 ref = caroncomb;
 }
 );
-width = 274;
+width = 260;
 },
 {
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
@@ -18,7 +18,7 @@ shapes = (
 ref = caroncomb;
 }
 );
-width = 353;
+width = 335;
 }
 );
 unicode = 711;

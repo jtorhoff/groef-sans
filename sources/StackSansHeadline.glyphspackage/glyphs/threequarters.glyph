@@ -9,15 +9,15 @@ shapes = (
 ref = three.numr;
 },
 {
-pos = (318,0);
+pos = (302,0);
 ref = fraction;
 },
 {
-pos = (410,0);
+pos = (390,0);
 ref = four.dnom;
 }
 );
-width = 709;
+width = 674;
 },
 {
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
@@ -26,15 +26,15 @@ shapes = (
 ref = three.numr;
 },
 {
-pos = (309,0);
+pos = (294,0);
 ref = fraction;
 },
 {
-pos = (453,0);
+pos = (430,0);
 ref = four.dnom;
 }
 );
-width = 760;
+width = 722;
 }
 );
 unicode = 190;

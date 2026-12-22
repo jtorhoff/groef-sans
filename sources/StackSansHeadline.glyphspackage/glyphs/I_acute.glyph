@@ -15,7 +15,7 @@ pos = (5,140);
 ref = acutecomb;
 }
 );
-width = 189;
+width = 180;
 },
 {
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
@@ -24,11 +24,11 @@ shapes = (
 ref = I;
 },
 {
-pos = (56,140);
+pos = (53,140);
 ref = acutecomb;
 }
 );
-width = 249;
+width = 237;
 }
 );
 unicode = 205;

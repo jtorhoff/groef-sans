@@ -11,19 +11,19 @@ shapes = (
 ref = U;
 },
 {
-pos = (205,140);
+pos = (195,140);
 ref = ringcomb;
 }
 );
-width = 623;
+width = 592;
 },
 {
 guides = (
 {
-pos = (220,129);
+pos = (209,129);
 },
 {
-pos = (220,129);
+pos = (209,129);
 }
 );
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
@@ -33,11 +33,11 @@ ref = U;
 },
 {
 alignment = -1;
-pos = (220,131);
+pos = (209,131);
 ref = ringcomb;
 }
 );
-width = 673;
+width = 639;
 }
 );
 unicode = 366;

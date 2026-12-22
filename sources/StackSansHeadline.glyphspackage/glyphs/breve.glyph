@@ -9,7 +9,7 @@ shapes = (
 ref = brevecomb;
 }
 );
-width = 286;
+width = 272;
 },
 {
 layerId = "7B07347B-11DE-4909-BA20-F43005BA30D7";
@@ -18,7 +18,7 @@ shapes = (
 ref = brevecomb;
 }
 );
-width = 390;
+width = 370;
 }
 );
 unicode = 728;
