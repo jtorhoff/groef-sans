@@ -190,11 +190,77 @@ def cyrillic():
     return surface
 
 
+# Each list is one column; each string is one paragraph.
+TEXT = [
+    [
+        "A record has only one groove on each side. It starts at the edge, "
+        "winds slowly towards the label, and on a long-playing album runs for "
+        "nearly half a kilometre. Everything you hear is drawn in its walls: "
+        "the kick drum, the breath before a verse, even the hiss of the tape "
+        "it was cut from.",
+        "In a stereo groove, each wall carries its own channel. The stylus "
+        "follows both at once, moving sideways, up and down, thousands of "
+        "times a second. “It shouldn’t work,” you might think, “and yet it "
+        "does.” Bass takes up the most room, so it’s turned down before "
+        "cutting; the amplifier then puts it back.",
+        "Hold a side up to the light and you can read it before you play it. "
+        "Loud passages look rough and wide, quiet ones smooth and glossy, and "
+        "the thin bright rings are the gaps between tracks. With practice you "
+        "can find a chorus by eye, lift the arm, and drop the needle within a "
+        "bar or two of where you wanted it. Off by one? Try again: 7 inches, "
+        "10 or 12, the trick is the same.",
+    ],
+    [
+        "The LP arrived in 1948, the 45 a year later. One was made for "
+        "listening, the other for jukeboxes, and for a while shops had to "
+        "stock both, along with the old 78s. Collectors still argue about "
+        "which sounds best: first pressings, quiet vinyl, or whatever happens "
+        "to be on the turntable.",
+        "Looking after them is simple. Keep them upright, away from the sun, "
+        "and hold them by the edge; brush off the dust before each play, not "
+        "after. A worn stylus does more harm than a careless guest, so "
+        "replace it in time. Treated well, a record will easily outlast the "
+        "player, the shelf, and quite possibly its owner.",
+        "Het woord groef is kort, maar je hoort er van alles in. Leg de naald "
+        "neer, wacht op de eerste tik, en de kamer verandert. Wie goed kijkt, "
+        "ziet de stille stukken glanzen: daar liggen de lijnen dicht bij "
+        "elkaar. Bij de harde passages worden ze breder, alsof de muziek zelf "
+        "om ruimte vraagt. Daarna draai je de plaat om, schuif je wat dichter "
+        "bij de boxen, en begint alles weer van voren af aan.",
+    ],
+]
+
+
+def text():
+    """Dense running text.
+
+    The images are shown at about half their size, so 32 pixels here reads as
+    16 CSS pixels, which is 12 points.
+    """
+    surface, canvas = new_canvas(PALE)
+    font, size, leading, gutter, indent = Font("Regular"), 32, 42, 73, 42
+    column = (WIDTH - 2 * MARGIN - gutter) / 2
+    for i, paragraphs in enumerate(TEXT):
+        left, y = MARGIN + i * (column + gutter), 95
+        for j, paragraph in enumerate(paragraphs):
+            line, x = "", left + (indent if j else 0)
+            for word in paragraph.split():
+                longer = f"{line} {word}".strip()
+                if x + font.width(longer, size) > left + column:
+                    fill(canvas, font.path(line, x, y, size), BLACK)
+                    line, x, y = word, left, y + leading
+                else:
+                    line = longer
+            fill(canvas, font.path(line, x, y, size), BLACK)
+            y += leading
+    return surface
+
+
 def main():
     output = Path(sys.argv[1]) if len(sys.argv) > 1 else DOCS
     output.mkdir(parents=True, exist_ok=True)
     srgb = ImageCms.ImageCmsProfile(ImageCms.createProfile("sRGB")).tobytes()
-    for number, draw in enumerate((title, weights, dots, alphabet, cyrillic), 1):
+    for number, draw in enumerate((title, weights, dots, alphabet, cyrillic, text), 1):
         pixels = draw().makeImageSnapshot().toarray(
             colorType=skia.kRGBA_8888_ColorType
         )

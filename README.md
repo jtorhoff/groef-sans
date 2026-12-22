@@ -24,6 +24,7 @@ It supports Latin (including Vietnamese), Cyrillic and Greek. The Cyrillic, Gree
 ![Sample Image](documentation/groefsans03.jpg)
 ![Sample Image](documentation/groefsans04.jpg)
 ![Sample Image](documentation/groefsans05.jpg)
+![Sample Image](documentation/groefsans06.jpg)
 
 ## About
 
