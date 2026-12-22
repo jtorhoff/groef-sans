@@ -4,7 +4,7 @@ Build the fonts first, then run from anywhere:
 
     venv/bin/python documentation/make_specimen.py [output file]
 
-The page is a single file with the variable font embedded, so it also works
+The page is a single file with the variable fonts embedded, so it also works
 when opened straight from disk. It is written next to this script unless an
 output file is given.
 """
@@ -24,7 +24,9 @@ from make_images import TEXT
 DOCS = Path(__file__).resolve().parent
 FONTS = DOCS.parent / "fonts"
 VARIABLE = FONTS / "variable" / "GroefSans[wght].ttf"
+ITALIC = FONTS / "variable" / "GroefSans-Italic[wght].ttf"
 WEBFONT = FONTS / "webfonts" / "GroefSans[wght].woff2"
+ITALIC_WEBFONT = FONTS / "webfonts" / "GroefSans-Italic[wght].woff2"
 
 WEIGHTS = [
     (200, "ExtraLight", "Platenspeler", "nl"),
@@ -35,15 +37,16 @@ WEIGHTS = [
     (700, "Bold", "Tourne-disque", "fr"),
 ]
 
-# (language, weight, size class, text)
+# (language, weight, size class, text); "italic" in the class sets it in italic
 HEADLINES = [
     ("en", 700, "xl", "Side A starts quietly"),
     ("en", 300, "l", "First pressing, fifty copies, all gone by Friday afternoon"),
+    ("en", 700, "l italic", "Quiet please, the needle is down"),
     ("nl", 600, "l", "Jij & ik op 45 toeren"),
     ("ru", 500, "m", "Тише, пластинка крутится"),
     ("el", 200, "m", "Ο δίσκος γυρίζει ακόμα"),
     ("vi", 700, "m", "Thả kim xuống và lắng nghe"),
-    ("en", 400, "m", "Lift the arm, flip it over, begin again"),
+    ("en", 400, "m italic", "Lift the arm, flip it over, begin again"),
 ]
 
 LANGUAGES = [
@@ -72,6 +75,7 @@ SIZES = [
     (40, 1.2, 400, "wide", [TEXT[0][0]]),
     (28, 1.3, 400, "wide", [TEXT[0][1]]),
     (20, 1.45, 400, "two", [TEXT[0][2], TEXT[1][0]]),
+    (20, 1.45, 400, "two italic", [TEXT[1][1]]),
     (16, 1.5, 400, "two", TEXT[0]),
     (14, 1.5, 400, "three", TEXT[0] + TEXT[1][:2]),
     (12, 1.5, 400, "three", TEXT[0] + TEXT[1][:2]),
@@ -165,7 +169,7 @@ def outline(font, name):
     return paths
 
 
-def glyph_cells(font):
+def glyph_cells(font, italic):
     cmap = font.getBestCmap()
     alternates = find_alternates(font, cmap)
     chars = {}
@@ -203,11 +207,12 @@ def glyph_cells(font):
         attributes = f'data-name="{escape(name)}" data-info="{escape(info[0])}"'
         if drawn:
             light, bold = outline(font, name)
-            box = f'data-width="{font["hmtx"][name][0]}"'
+            italic_light, italic_bold = outline(italic, name)
             body = (
-                f'<svg viewBox="0 -1000 1000 1300" aria-hidden="true" {box}>'
+                '<svg viewBox="0 -1000 1000 1300" aria-hidden="true">'
                 f'<path transform="scale(1 -1)" d="{light}" data-light="{light}" '
-                f'data-bold="{bold}"/></svg>'
+                f'data-bold="{bold}" data-italic-light="{italic_light}" '
+                f'data-italic-bold="{italic_bold}"/></svg>'
             )
         elif blank:
             body = '<span class="blank" aria-hidden="true"></span>'
@@ -235,11 +240,14 @@ def check_coverage(font):
 def build():
     font = TTFont(VARIABLE)
     check_coverage(font)
-    groups, count = glyph_cells(font)
+    italic = TTFont(ITALIC)
+    assert italic.getGlyphOrder() == font.getGlyphOrder()
+    groups, count = glyph_cells(font, italic)
 
     weights = "\n".join(
         f'<li style="font-weight:{weight}"><span class="word" lang="{language}">{word}'
-        f"</span><span>{name} {weight}</span></li>"
+        f'</span><span class="word italic" lang="{language}">{word}</span>'
+        f'<span class="name">{name} {weight}</span></li>'
         for weight, name, word, language in WEIGHTS
     )
     headlines = "\n".join(
@@ -248,7 +256,8 @@ def build():
         for language, weight, size, text in HEADLINES
     )
     sizes = "\n".join(
-        f'<div class="size"><h3>{size} px</h3><div class="{width}" '
+        f'<div class="size"><h3>{size} px{" italic" if "italic" in width else ""}</h3>'
+        f'<div class="{width}" '
         f'style="font-size:{size}px;line-height:{leading};font-weight:{weight}">'
         + "".join(f"<p>{escape(text)}</p>" for text in paragraphs)
         + "</div></div>"
@@ -276,6 +285,7 @@ def build():
     page = (DOCS / "specimen_template.html").read_text(encoding="utf-8")
     for key, value in {
         "FONT": base64.b64encode(WEBFONT.read_bytes()).decode(),
+        "ITALIC_FONT": base64.b64encode(ITALIC_WEBFONT.read_bytes()).decode(),
         "COUNT": f"{count:,}",
         "GROOVES": grooves,
         "WEIGHTS": weights,

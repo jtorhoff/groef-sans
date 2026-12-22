@@ -10,6 +10,12 @@
   src: url("data:font/woff2;base64,{{FONT}}") format("woff2");
   font-weight: 200 700;
 }
+@font-face {
+  font-family: "Groef Sans";
+  src: url("data:font/woff2;base64,{{ITALIC_FONT}}") format("woff2");
+  font-weight: 200 700;
+  font-style: italic;
+}
 :root {
   --green: #0f3b2e;
   --pink: #f7b5d0;
@@ -27,6 +33,7 @@ body {
 }
 .band { padding: clamp(56px, 8vw, 120px) var(--edge); }
 h2 { font-size: 28px; line-height: 1.2; font-weight: 600; margin-bottom: clamp(28px, 4vw, 56px); text-wrap: balance; }
+.italic { font-style: italic; }
 h3 { font-size: 16px; line-height: 1.4; font-weight: 600; }
 
 header {
@@ -46,9 +53,9 @@ header p { position: relative; max-width: min(25em, 38vw); font-size: clamp(17px
 
 .weights { color: var(--pale); background: var(--green); }
 .weights ul { list-style: none; padding: 0; }
-.weights li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; column-gap: 32px; }
-.weights .word { font-size: clamp(40px, 8.6vw, 158px); line-height: 1.16; margin-left: -.05em; }
-.weights li span:last-child { color: var(--pink); font-weight: 400; }
+.weights li { display: grid; grid-template-columns: 1fr 1fr 110px; column-gap: 24px; align-items: baseline; }
+.weights .word { font-size: clamp(30px, 4.9vw, 96px); line-height: 1.3; }
+.weights .name { color: var(--pink); font-weight: 400; text-align: right; white-space: nowrap; }
 
 .headlines p { text-wrap: balance; }
 .headlines p + p { margin-top: clamp(28px, 4vw, 60px); }
@@ -71,11 +78,13 @@ header p { position: relative; max-width: min(25em, 38vw); font-size: clamp(17px
 
 .glyphs { padding-bottom: 0; }
 .bar { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: 4px; padding: 12px var(--edge); margin: 0 calc(-1 * var(--edge)); background: var(--pale); border: 0; }
+.bar .slope { margin-left: 16px; }
+.bar .slope input:not(:checked) + span { box-shadow: inset 0 0 0 1.5px currentColor; }
 .bar legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .bar input { position: absolute; opacity: 0; }
 .bar span { display: block; padding: 7px 14px; border-radius: 99px; cursor: pointer; }
 .bar label:hover span { background: #d9e5e0; }
-.bar input:checked + span { color: var(--pale); background: var(--green); }
+.bar input:checked + span { color: var(--pale); background: var(--green); box-shadow: none; }
 .bar input:focus-visible + span { outline: 3px solid var(--hot); outline-offset: 2px; }
 .overview { display: grid; grid-template-columns: minmax(0, 1fr) clamp(240px, 25vw, 380px); gap: 48px; align-items: start; }
 .overview section { padding: 20px 0 36px; }
@@ -83,7 +92,7 @@ header p { position: relative; max-width: min(25em, 38vw); font-size: clamp(17px
 .grid { --glyph-weight: 400; display: grid; grid-template-columns: repeat(auto-fill, minmax(60px, 1fr)); gap: 2px; margin-top: 12px; }
 .grid button {
   height: 72px; padding: 0; border: 0; border-radius: 4px; overflow: hidden;
-  font: inherit; font-weight: var(--weight, 400); font-size: 32px; line-height: 72px;
+  font: inherit; font-weight: var(--weight, 400); font-style: var(--style, normal); font-size: 32px; line-height: 72px;
   color: inherit; background: #fff; cursor: pointer;
 }
 .grid button:hover { background: var(--pink); }
@@ -93,7 +102,7 @@ svg path { fill: currentColor; }
 .grid svg { display: block; height: 42px; margin: 15px auto; overflow: visible; }
 .blank { display: inline-block; width: 18px; height: 18px; border: 1.5px dashed #7d948b; vertical-align: middle; }
 aside { position: sticky; top: 72px; margin: 20px 0 48px; padding: 24px; border-radius: 6px; color: var(--green); background: var(--pink); }
-#big { height: clamp(180px, 20vw, 290px); display: grid; place-items: center; font-size: clamp(130px, 14vw, 210px); line-height: 1; font-weight: var(--weight, 400); overflow: hidden; }
+#big { height: clamp(180px, 20vw, 290px); display: grid; place-items: center; font-size: clamp(130px, 14vw, 210px); line-height: 1; font-weight: var(--weight, 400); font-style: var(--style, normal); overflow: hidden; }
 #big svg { height: 1.3em; overflow: visible; }
 #big .blank { width: .5em; height: .5em; border-width: 3px; border-color: currentColor; }
 #name { font-size: 20px; font-weight: 600; overflow-wrap: anywhere; }
@@ -105,6 +114,10 @@ footer a { color: var(--pink); text-underline-offset: 3px; }
 footer a:focus-visible { outline: 3px solid var(--hot); outline-offset: 3px; }
 
 @media (max-width: 760px) {
+  .weights li { grid-template-columns: minmax(0, 1fr); }
+  .weights li + li { margin-top: 22px; }
+  .weights .word { font-size: 11.5vw; line-height: 1.12; white-space: nowrap; }
+  .weights .name { grid-row: 1; text-align: left; }
   header.band { min-height: 0; justify-content: flex-start; gap: 28px; padding-bottom: 78vw; }
   header svg { width: 130vw; right: -45vw; bottom: -65vw; }
   header p { max-width: 25em; }
@@ -129,11 +142,11 @@ footer a:focus-visible { outline: 3px solid var(--hot); outline-offset: 3px; }
     <circle r="34" fill="#0f3b2e"/>
   </svg>
   <h1>Groef<br>Sans</h1>
-  <p>A grotesque with round dots and open spacing, named after the Dutch word for the groove of a record. Six weights and {{COUNT}} glyphs for Latin, Cyrillic and Greek.</p>
+  <p>A grotesque with round dots and open spacing, named after the Dutch word for the groove of a record. Six weights with italics, and {{COUNT}} glyphs for Latin, Cyrillic and Greek.</p>
 </header>
 <main>
   <section class="band weights">
-    <h2>Six weights</h2>
+    <h2>Six weights, upright and italic</h2>
     <ul>
 {{WEIGHTS}}
     </ul>
@@ -154,7 +167,7 @@ footer a:focus-visible { outline: 3px solid var(--hot); outline-offset: 3px; }
   </section>
   <section class="band glyphs">
     <h2>All {{COUNT}} glyphs</h2>
-    <fieldset class="bar"><legend>Weight</legend>{{PICKER}}</fieldset>
+    <fieldset class="bar"><legend>Weight and style</legend>{{PICKER}}<label class="slope"><input type="checkbox" id="italic"><span class="italic">Italic</span></label></fieldset>
     <div class="overview">
       <div>
 {{GLYPHS}}
@@ -177,14 +190,16 @@ const big = document.getElementById('big');
 const position = { 200: 0, 300: .075, 400: .15, 500: .4375, 600: .7125, 700: 1 };
 const numbers = /-?\d+/g;
 let weight = 400;
+let italic = false;
 let selected;
 
 function drawOutlines(root) {
   for (const path of root.querySelectorAll('path[data-light]')) {
-    const bold = path.dataset.bold.match(numbers) || [];
+    const { light, bold, italicLight, italicBold } = path.dataset;
+    const target = (italic ? italicBold : bold).match(numbers) || [];
     let i = 0;
-    path.setAttribute('d', path.dataset.light.replace(numbers, (light) =>
-      +light + (bold[i++] - light) * position[weight]));
+    path.setAttribute('d', (italic ? italicLight : light).replace(numbers, (from) =>
+      +from + (target[i++] - from) * position[weight]));
   }
 }
 
@@ -210,9 +225,12 @@ overview.addEventListener('click', (event) => {
   if (button) select(button);
 });
 overview.addEventListener('change', (event) => {
-  weight = event.target.value;
+  if (event.target.id === 'italic') italic = event.target.checked;
+  else weight = event.target.value;
   overview.style.setProperty('--weight', weight);
+  overview.style.setProperty('--style', italic ? 'italic' : 'normal');
   drawOutlines(overview);
+  fitOutlines(overview);
 });
 
 drawOutlines(overview);
