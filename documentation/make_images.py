@@ -1,0 +1,188 @@
+"""Render the documentation images from the built fonts.
+
+Build the fonts first, then run from anywhere:
+
+    venv/bin/python documentation/make_images.py [output folder]
+
+Images are written next to this script unless an output folder is given.
+"""
+
+import sys
+from pathlib import Path
+
+import skia
+import uharfbuzz as hb
+from PIL import Image, ImageCms
+
+DOCS = Path(__file__).resolve().parent
+FONTS = DOCS.parent / "fonts" / "ttf"
+
+WIDTH, HEIGHT, MARGIN = 1813, 1020, 70
+GREEN, PINK, PALE = "#0F3B2E", "#F7B5D0", "#EDF3F1"
+BLACK, HOT_PINK = "#101413", "#DF447E"
+WEIGHTS = ["ExtraLight", "Light", "Regular", "Medium", "SemiBold", "Bold"]
+
+
+class Font:
+    def __init__(self, weight):
+        path = str(FONTS / f"GroefSans-{weight}.ttf")
+        self.shaper = hb.Font(hb.Face(hb.Blob.from_file_path(path)))
+        # Outlines are taken at 1000 units (the font's em) and scaled later.
+        self.outlines = skia.Font(skia.Typeface.MakeFromFile(path), 1000)
+        self.outlines.setHinting(skia.FontHinting.kNone)
+        self.outlines.setLinearMetrics(True)
+
+    def shape(self, text):
+        """Return [(glyph id, x)] and the total width, in font units."""
+        buf = hb.Buffer()
+        buf.add_str(text)
+        buf.guess_segment_properties()
+        hb.shape(self.shaper, buf)
+        x, glyphs = 0, []
+        for info, pos in zip(buf.glyph_infos, buf.glyph_positions):
+            glyphs.append((info.codepoint, x + pos.x_offset))
+            x += pos.x_advance
+        return glyphs, x
+
+    def width(self, text, size):
+        return self.shape(text)[1] * size / 1000
+
+    def path(self, text, x, y, size):
+        result = skia.Path()
+        for glyph, glyph_x in self.shape(text)[0]:
+            outline = self.outlines.getPath(glyph)
+            if outline is None:
+                continue
+            matrix = skia.Matrix()
+            matrix.setScale(size / 1000, size / 1000)
+            matrix.postTranslate(x + glyph_x * size / 1000, y)
+            outline.transform(matrix)
+            result.addPath(outline)
+        return result
+
+
+def rgb(value):
+    return skia.Color(*(int(value[i : i + 2], 16) for i in (1, 3, 5)))
+
+
+def new_canvas(background):
+    surface = skia.Surface(WIDTH, HEIGHT)
+    canvas = surface.getCanvas()
+    canvas.clear(rgb(background))
+    return surface, canvas
+
+
+def fill(canvas, path, color):
+    canvas.drawPath(path, skia.Paint(AntiAlias=True, Color=rgb(color)))
+
+
+def split_contours(path):
+    contours = []
+    for verb, points in path:
+        if verb == skia.Path.kMove_Verb:
+            contours.append(skia.Path())
+            contours[-1].moveTo(points[0])
+        elif verb == skia.Path.kLine_Verb:
+            contours[-1].lineTo(points[1])
+        elif verb == skia.Path.kQuad_Verb:
+            contours[-1].quadTo(points[1], points[2])
+        elif verb == skia.Path.kCubic_Verb:
+            contours[-1].cubicTo(points[1], points[2], points[3])
+        elif verb == skia.Path.kClose_Verb:
+            contours[-1].close()
+    return contours
+
+
+def title():
+    """The family name next to a record."""
+    surface, canvas = new_canvas(PINK)
+    x, y = 1500, HEIGHT
+
+    def disc(radius, color):
+        canvas.drawCircle(x, y, radius, skia.Paint(AntiAlias=True, Color=rgb(color)))
+
+    disc(800, GREEN)
+    for i in range(23):
+        groove = skia.Paint(
+            AntiAlias=True,
+            Color=rgb(PINK),
+            Style=skia.Paint.kStroke_Style,
+            StrokeWidth=5.5 if i % 5 == 2 else 1.4,
+        )
+        canvas.drawCircle(x, y, 784 - 22 * i, groove)
+    disc(245, PINK)
+    disc(34, GREEN)
+
+    font = Font("Bold")
+    fill(canvas, font.path("Groef", MARGIN, 300, 290), GREEN)
+    fill(canvas, font.path("Sans", MARGIN, 560, 290), GREEN)
+    return surface
+
+
+def weights():
+    """One word in every weight, with the weight names on the right."""
+    surface, canvas = new_canvas(GREEN)
+    label = Font("Regular")
+    for i, weight in enumerate(WEIGHTS):
+        y = 165 + 157 * i
+        fill(canvas, Font(weight).path("Platenspeler", MARGIN, y, 158), PALE)
+        x = WIDTH - MARGIN - label.width(weight, 40)
+        fill(canvas, label.path(weight, x, y, 40), PINK)
+    return surface
+
+
+def dots():
+    """Large words with every round dot picked out in pink."""
+    surface, canvas = new_canvas(PALE)
+    font = Font("Bold")
+    # The first line is moved right to make room for the tail of the j.
+    for text, x, y in (("jij & ik?", MARGIN + 25, 430), ("reünie!", MARGIN, 880)):
+        letters, round_dots = skia.Path(), skia.Path()
+        for contour in split_contours(font.path(text, x, y, 440)):
+            box = contour.computeTightBounds()
+            is_dot = abs(box.width() - box.height()) < 2 and 60 < box.width() < 90
+            (round_dots if is_dot else letters).addPath(contour)
+        fill(canvas, letters, BLACK)
+        fill(canvas, round_dots, HOT_PINK)
+    return surface
+
+
+def alphabet():
+    """The character set, with each row justified between the margins."""
+    surface, canvas = new_canvas(BLACK)
+    font, size = Font("Medium"), 140
+    rows = [
+        ("ABCDEFGHIJKLM", PALE),
+        ("NOPQRSTUVWXYZ", PALE),
+        ("abcdefghijklmn", PALE),
+        ("opqrstuvwxyz", PALE),
+        ("0123456789&@", PINK),
+        ("ÄÇÉÑØÞßæœðłž", PINK),
+    ]
+    for i, (row, color) in enumerate(rows):
+        widths = [font.width(char, size) for char in row]
+        gap = (WIDTH - 2 * MARGIN - sum(widths)) / (len(row) - 1)
+        x = MARGIN
+        for char, width in zip(row, widths):
+            fill(canvas, font.path(char, x, 165 + 158 * i, size), color)
+            x += width + gap
+    return surface
+
+
+def main():
+    output = Path(sys.argv[1]) if len(sys.argv) > 1 else DOCS
+    output.mkdir(parents=True, exist_ok=True)
+    srgb = ImageCms.ImageCmsProfile(ImageCms.createProfile("sRGB")).tobytes()
+    for number, draw in enumerate((title, weights, dots, alphabet), 1):
+        pixels = draw().makeImageSnapshot().toarray(
+            colorType=skia.kRGBA_8888_ColorType
+        )
+        path = output / f"groefsans{number:02}.jpg"
+        Image.fromarray(pixels).convert("RGB").save(
+            path, quality=95, subsampling=0, icc_profile=srgb
+        )
+        print(path)
+
+
+if __name__ == "__main__":
+    main()
