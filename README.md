@@ -13,13 +13,15 @@
 [Outline Correctness]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FOutlineCorrectnessChecks.json
 [Glyphset]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FGlyphsetChecks.json
 
-Groef Sans is a grotesque sans serif with round dots, open spacing and six weights from ExtraLight to Bold. The name is Dutch for "groove", as in the groove of a record.
+Groef Sans is a grotesque sans serif with round dots, open spacing and six weights from ExtraLight to Bold, each with an italic. The name is Dutch for "groove", as in the groove of a record.
 
 It is a modified version of [Stack Sans](https://github.com/DylanYoungKoto/Stack-Sans), designed by Koto and Dylan Young.
 
 It supports Latin (including Vietnamese), Cyrillic and Greek. The Cyrillic, Greek and additional Latin glyphs are drawn from Groef Sans shapes where possible, and otherwise adapted from [Google Sans](https://github.com/googlefonts/googlesans), which is also licensed under the SIL Open Font License.
 
 For headlines, running text in eighteen languages and every glyph, download [the specimen page](documentation/specimen.html) and open it in a browser. After rebuilding the fonts, update it with `venv/bin/python documentation/make_specimen.py`.
+
+The italics are derived from the upright letters. After changing the upright source, run `venv/bin/python sources/make_italic.py` before building the fonts.
 
 ![Sample Image](documentation/groefsans01.jpg)
 ![Sample Image](documentation/groefsans02.jpg)
