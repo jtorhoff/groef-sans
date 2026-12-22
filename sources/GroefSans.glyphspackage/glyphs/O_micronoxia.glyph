@@ -1,0 +1,36 @@
+{
+color = 10;
+glyphname = Omicronoxia;
+kernRight = KO_O;
+layers = (
+{
+layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
+shapes = (
+{
+pos = (197,0);
+ref = Omicron;
+},
+{
+pos = (-20,0);
+ref = oxia.case;
+}
+);
+width = 969;
+},
+{
+layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
+shapes = (
+{
+pos = (108,0);
+ref = Omicron;
+},
+{
+pos = (-18,0);
+ref = oxia.case;
+}
+);
+width = 891;
+}
+);
+unicode = 8185;
+}

@@ -1,0 +1,35 @@
+{
+color = 10;
+glyphname = AEacute;
+kernLeft = KO_AE;
+kernRight = KO_E;
+layers = (
+{
+layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
+shapes = (
+{
+ref = AE;
+},
+{
+pos = (394,140);
+ref = acutecomb;
+}
+);
+width = 948;
+},
+{
+layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
+shapes = (
+{
+ref = AE;
+},
+{
+pos = (363,140);
+ref = acutecomb;
+}
+);
+width = 922;
+}
+);
+unicode = 508;
+}

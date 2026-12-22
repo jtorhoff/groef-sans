@@ -1,0 +1,36 @@
+{
+color = 10;
+glyphname = Alphapsiliperispomeni;
+kernRight = KO_A;
+layers = (
+{
+layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
+shapes = (
+{
+pos = (159,0);
+ref = Alpha;
+},
+{
+pos = (-16,0);
+ref = psiliperispomeni.case;
+}
+);
+width = 854;
+},
+{
+layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
+shapes = (
+{
+pos = (153,0);
+ref = Alpha;
+},
+{
+pos = (-7,0);
+ref = psiliperispomeni.case;
+}
+);
+width = 819;
+}
+);
+unicode = 7950;
+}

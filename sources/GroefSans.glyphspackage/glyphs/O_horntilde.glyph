@@ -1,0 +1,35 @@
+{
+color = 10;
+glyphname = Ohorntilde;
+kernLeft = KO_LAT_O;
+kernRight = KO_LAT_Ohorn;
+layers = (
+{
+layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
+shapes = (
+{
+ref = Ohorn;
+},
+{
+pos = (168,140);
+ref = tildecomb;
+}
+);
+width = 789;
+},
+{
+layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
+shapes = (
+{
+ref = Ohorn;
+},
+{
+pos = (236,140);
+ref = tildecomb;
+}
+);
+width = 783;
+}
+);
+unicode = 7904;
+}

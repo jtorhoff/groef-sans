@@ -1,0 +1,49 @@
+{
+color = 10;
+glyphname = "Endescender-cy";
+kernLeft = KO_H;
+kernRight = KO_CYR_Tse;
+layers = (
+{
+layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
+shapes = (
+{
+ref = H;
+},
+{
+closed = 1;
+nodes = (
+(564,-141,l),
+(703,-141,l),
+(703,113,l),
+(525,113,l),
+(525,0,l),
+(564,0,l)
+);
+}
+);
+width = 749;
+},
+{
+layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
+shapes = (
+{
+ref = H;
+},
+{
+closed = 1;
+nodes = (
+(628,-141,l),
+(704,-141,l),
+(704,62,l),
+(599,62,l),
+(599,0,l),
+(628,0,l)
+);
+}
+);
+width = 756;
+}
+);
+unicode = 1186;
+}

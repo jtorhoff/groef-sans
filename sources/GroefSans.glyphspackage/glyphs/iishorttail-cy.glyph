@@ -1,0 +1,47 @@
+{
+color = 10;
+glyphname = "iishorttail-cy";
+kernLeft = KO_n;
+kernRight = KO_CYR_tse;
+layers = (
+{
+layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
+shapes = (
+{
+ref = "iishort-cy";
+},
+{
+closed = 1;
+nodes = (
+(497,109,l),
+(497,0,l),
+(445,-141,l),
+(580,-141,l),
+(674,109,l)
+);
+}
+);
+width = 717;
+},
+{
+layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
+shapes = (
+{
+ref = "iishort-cy";
+},
+{
+closed = 1;
+nodes = (
+(512,64,l),
+(512,0,l),
+(459,-141,l),
+(537,-141,l),
+(614,64,l)
+);
+}
+);
+width = 662;
+}
+);
+unicode = 1163;
+}

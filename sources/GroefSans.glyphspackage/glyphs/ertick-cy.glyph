@@ -1,0 +1,45 @@
+{
+color = 10;
+glyphname = "ertick-cy";
+kernLeft = KO_n;
+kernRight = KO_o;
+layers = (
+{
+layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
+shapes = (
+{
+ref = p;
+},
+{
+closed = 1;
+nodes = (
+(510,-68,l),
+(580,-30,l),
+(391,235,l),
+(323,190,l)
+);
+}
+);
+width = 657;
+},
+{
+layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
+shapes = (
+{
+ref = p;
+},
+{
+closed = 1;
+nodes = (
+(509,-78,l),
+(559,-45,l),
+(369,202,l),
+(320,166,l)
+);
+}
+);
+width = 637;
+}
+);
+unicode = 1167;
+}

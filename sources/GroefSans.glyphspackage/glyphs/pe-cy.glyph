@@ -1,0 +1,67 @@
+{
+color = 6;
+glyphname = "pe-cy";
+kernLeft = KO_n;
+kernRight = KO_n;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (306,0);
+},
+{
+name = top;
+pos = (306,560);
+}
+);
+layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
+shapes = (
+{
+closed = 1;
+nodes = (
+(66,0,l),
+(209,0,l),
+(209,451,l),
+(404,451,l),
+(404,0,l),
+(547,0,l),
+(547,560,l),
+(66,560,l)
+);
+}
+);
+width = 613;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (285,0);
+},
+{
+name = top;
+pos = (285,560);
+}
+);
+layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
+shapes = (
+{
+closed = 1;
+nodes = (
+(72,0,l),
+(145,0,l),
+(145,496,l),
+(425,496,l),
+(425,0,l),
+(498,0,l),
+(498,560,l),
+(72,560,l)
+);
+}
+);
+width = 570;
+}
+);
+unicode = 1087;
+}

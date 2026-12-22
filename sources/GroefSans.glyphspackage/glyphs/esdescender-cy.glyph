@@ -1,0 +1,45 @@
+{
+color = 10;
+glyphname = "esdescender-cy";
+kernLeft = KO_o;
+kernRight = KO_c;
+layers = (
+{
+layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
+shapes = (
+{
+ref = "es-cy";
+},
+{
+closed = 1;
+nodes = (
+(261,-141,l),
+(389,-141,l),
+(389,53,l),
+(261,53,l)
+);
+}
+);
+width = 629;
+},
+{
+layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
+shapes = (
+{
+ref = "es-cy";
+},
+{
+closed = 1;
+nodes = (
+(294,-141,l),
+(367,-141,l),
+(367,21,l),
+(294,21,l)
+);
+}
+);
+width = 638;
+}
+);
+unicode = 1195;
+}

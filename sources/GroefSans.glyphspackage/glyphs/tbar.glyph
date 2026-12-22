@@ -1,0 +1,46 @@
+{
+color = 10;
+glyphname = tbar;
+kernLeft = KO_LAT_t;
+kernRight = KO_LAT_t;
+layers = (
+{
+layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
+shapes = (
+{
+pos = (24,0);
+ref = t;
+},
+{
+closed = 1;
+nodes = (
+(44,240,l),
+(390,240,l),
+(390,340,l),
+(44,340,l)
+);
+}
+);
+width = 435;
+},
+{
+layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
+shapes = (
+{
+ref = t;
+},
+{
+closed = 1;
+nodes = (
+(53,255,l),
+(343,255,l),
+(343,325,l),
+(53,325,l)
+);
+}
+);
+width = 408;
+}
+);
+unicode = 359;
+}

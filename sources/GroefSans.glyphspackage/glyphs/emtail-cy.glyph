@@ -1,0 +1,47 @@
+{
+color = 10;
+glyphname = "emtail-cy";
+kernLeft = KO_n;
+kernRight = KO_CYR_tse;
+layers = (
+{
+layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
+shapes = (
+{
+ref = "em-cy";
+},
+{
+closed = 1;
+nodes = (
+(607,109,l),
+(607,0,l),
+(555,-141,l),
+(690,-141,l),
+(785,109,l)
+);
+}
+);
+width = 827;
+},
+{
+layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
+shapes = (
+{
+ref = "em-cy";
+},
+{
+closed = 1;
+nodes = (
+(610,64,l),
+(610,0,l),
+(557,-141,l),
+(635,-141,l),
+(711,64,l)
+);
+}
+);
+width = 760;
+}
+);
+unicode = 1230;
+}

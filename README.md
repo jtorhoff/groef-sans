@@ -17,6 +17,8 @@ Groef Sans is a grotesque sans serif with round dots, open spacing and six weigh
 
 It is a modified version of [Stack Sans](https://github.com/DylanYoungKoto/Stack-Sans), designed by Koto and Dylan Young.
 
+It supports Latin (including Vietnamese), Cyrillic and Greek. The Cyrillic, Greek and additional Latin glyphs are drawn from Groef Sans shapes where possible, and otherwise adapted from [Google Sans](https://github.com/googlefonts/googlesans), which is also licensed under the SIL Open Font License.
+
 ![Sample Image](documentation/groefsans01.jpg)
 ![Sample Image](documentation/groefsans02.jpg)
 ![Sample Image](documentation/groefsans03.jpg)

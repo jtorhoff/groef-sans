@@ -1,0 +1,49 @@
+{
+color = 10;
+glyphname = "Eldescender-cy";
+kernLeft = KO_CYR_El;
+kernRight = KO_CYR_Tse;
+layers = (
+{
+layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
+shapes = (
+{
+ref = "El-cy";
+},
+{
+closed = 1;
+nodes = (
+(582,-141,l),
+(721,-141,l),
+(721,113,l),
+(543,113,l),
+(543,0,l),
+(582,0,l)
+);
+}
+);
+width = 767;
+},
+{
+layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
+shapes = (
+{
+ref = "El-cy";
+},
+{
+closed = 1;
+nodes = (
+(621,-141,l),
+(697,-141,l),
+(697,62,l),
+(592,62,l),
+(592,0,l),
+(621,0,l)
+);
+}
+);
+width = 749;
+}
+);
+unicode = 1326;
+}

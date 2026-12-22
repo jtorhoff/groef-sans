@@ -1,0 +1,27 @@
+{
+color = 10;
+glyphname = "we-cy";
+kernLeft = KO_w;
+kernRight = KO_w;
+layers = (
+{
+layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
+shapes = (
+{
+ref = w;
+}
+);
+width = 835;
+},
+{
+layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
+shapes = (
+{
+ref = w;
+}
+);
+width = 766;
+}
+);
+unicode = 1309;
+}

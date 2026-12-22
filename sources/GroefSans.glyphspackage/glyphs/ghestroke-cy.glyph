@@ -1,0 +1,47 @@
+{
+color = 10;
+glyphname = "ghestroke-cy";
+kernLeft = KO_CYR_gstrk;
+kernRight = KO_CYR_te;
+layers = (
+{
+layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
+shapes = (
+{
+pos = (29,0);
+ref = "ge-cy";
+},
+{
+closed = 1;
+nodes = (
+(381,235,l),
+(381,327,l),
+(43,327,l),
+(43,235,l)
+);
+}
+);
+width = 506;
+},
+{
+layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
+shapes = (
+{
+pos = (41,0);
+ref = "ge-cy";
+},
+{
+closed = 1;
+nodes = (
+(354,250,l),
+(354,313,l),
+(45,313,l),
+(45,250,l)
+);
+}
+);
+width = 485;
+}
+);
+unicode = 1171;
+}

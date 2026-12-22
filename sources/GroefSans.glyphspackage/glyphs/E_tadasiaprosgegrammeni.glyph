@@ -1,0 +1,44 @@
+{
+color = 10;
+glyphname = Etadasiaprosgegrammeni;
+kernRight = KO_H;
+layers = (
+{
+layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
+shapes = (
+{
+pos = (208,0);
+ref = Eta;
+},
+{
+pos = (-20,0);
+ref = dasia.case;
+},
+{
+pos = (537,0);
+ref = ypogegrammeni;
+}
+);
+width = 909;
+},
+{
+layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
+shapes = (
+{
+pos = (186,0);
+ref = Eta;
+},
+{
+pos = (-18,0);
+ref = dasia.case;
+},
+{
+pos = (519,0);
+ref = ypogegrammeni;
+}
+);
+width = 876;
+}
+);
+unicode = 8089;
+}

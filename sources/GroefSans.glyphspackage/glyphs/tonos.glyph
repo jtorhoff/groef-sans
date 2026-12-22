@@ -1,0 +1,59 @@
+{
+color = 6;
+glyphname = tonos;
+kernLeft = KO_n;
+kernRight = KO_n;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (213,0);
+},
+{
+name = top;
+pos = (213,560);
+}
+);
+layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
+shapes = (
+{
+closed = 1;
+nodes = (
+(114,663,l),
+(226,663,l),
+(312,826,l),
+(145,826,l)
+);
+}
+);
+width = 393;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (187,0);
+},
+{
+name = top;
+pos = (187,560);
+}
+);
+layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
+shapes = (
+{
+closed = 1;
+nodes = (
+(122,663,l),
+(195,663,l),
+(252,816,l),
+(162,816,l)
+);
+}
+);
+width = 332;
+}
+);
+unicode = 900;
+}
