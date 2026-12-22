@@ -32,11 +32,13 @@ class Font:
         self.outlines.setHinting(skia.FontHinting.kNone)
         self.outlines.setLinearMetrics(True)
 
-    def shape(self, text):
+    def shape(self, text, language=None):
         """Return [(glyph id, x)] and the total width, in font units."""
         buf = hb.Buffer()
         buf.add_str(text)
         buf.guess_segment_properties()
+        if language:
+            buf.language = language
         hb.shape(self.shaper, buf)
         x, glyphs = 0, []
         for info, pos in zip(buf.glyph_infos, buf.glyph_positions):
@@ -44,12 +46,12 @@ class Font:
             x += pos.x_advance
         return glyphs, x
 
-    def width(self, text, size):
-        return self.shape(text)[1] * size / 1000
+    def width(self, text, size, language=None):
+        return self.shape(text, language)[1] * size / 1000
 
-    def path(self, text, x, y, size):
+    def path(self, text, x, y, size, language=None):
         result = skia.Path()
-        for glyph, glyph_x in self.shape(text)[0]:
+        for glyph, glyph_x in self.shape(text, language)[0]:
             outline = self.outlines.getPath(glyph)
             if outline is None:
                 continue
@@ -169,11 +171,30 @@ def alphabet():
     return surface
 
 
+def cyrillic():
+    """Words for records and sound in five languages, named on the right."""
+    surface, canvas = new_canvas(PINK)
+    font, label = Font("Bold"), Font("Regular")
+    rows = [
+        ("Пластинка", "Русский", "ru"),
+        ("Платівка", "Українська", "uk"),
+        ("Звукозапис", "Български", "bg"),
+        ("Грамофон", "Српски", "sr"),
+        ("Күйтабақ", "Қазақша", "kk"),
+    ]
+    for i, (word, name, language) in enumerate(rows):
+        y = 178 + 187 * i
+        fill(canvas, font.path(word, MARGIN, y, 158, language), GREEN)
+        x = WIDTH - MARGIN - label.width(name, 40, language)
+        fill(canvas, label.path(name, x, y, 40, language), GREEN)
+    return surface
+
+
 def main():
     output = Path(sys.argv[1]) if len(sys.argv) > 1 else DOCS
     output.mkdir(parents=True, exist_ok=True)
     srgb = ImageCms.ImageCmsProfile(ImageCms.createProfile("sRGB")).tobytes()
-    for number, draw in enumerate((title, weights, dots, alphabet), 1):
+    for number, draw in enumerate((title, weights, dots, alphabet, cyrillic), 1):
         pixels = draw().makeImageSnapshot().toarray(
             colorType=skia.kRGBA_8888_ColorType
         )
