@@ -1,4 +1,4 @@
-# Stack Sans
+# Groef Sans
 
 [![][Fontspector]](https://googlefonts.github.io/googlefonts-project-template/fontspector/fontspector-report.html)
 [![][OpenType]](https://googlefonts.github.io/googlefonts-project-template/fontspector/fontspector-report.html)
@@ -13,12 +13,14 @@
 [Outline Correctness]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FOutlineCorrectnessChecks.json
 [Glyphset]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FGlyphsetChecks.json
 
-Stack Sans is a sans serif font family rooted in modernist inspiration, striking a balance between timelessness and innovation. Its distinctive notched detailing, inspired by the building process, creates a recognizable signature that is unique to Stack Sans. Crafted uniquely for Stack Overflow, Stack Sans allows for typographic expression regardless of scale.
+Groef Sans is a grotesque sans serif with round dots, open spacing and six weights from ExtraLight to Bold. The name is Dutch for "groove", as in the groove of a record.
 
-![Sample Image](documentation/stacksans01.jpg)
-![Sample Image](documentation/stacksans02.jpg)
-![Sample Image](documentation/stacksans03.jpg)
-![Sample Image](documentation/stacksans04.jpg)
+It is a modified version of [Stack Sans](https://github.com/DylanYoungKoto/Stack-Sans), designed by Koto and Dylan Young.
+
+![Sample Image](documentation/groefsans01.jpg)
+![Sample Image](documentation/groefsans02.jpg)
+![Sample Image](documentation/groefsans03.jpg)
+![Sample Image](documentation/groefsans04.jpg)
 
 ## About
 

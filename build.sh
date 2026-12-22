@@ -9,8 +9,8 @@ fi
 
 log() { echo -e "\n➡️  $1\n"; }
 
-# --- Build Text ---
-log "Building Stack Sans Text..."
-gftools builder sources/config-text.yaml
+# --- Build ---
+log "Building Groef Sans..."
+gftools builder sources/config.yaml
 
-log "✅ All builds complete!"
+log "✅ Build complete!"
