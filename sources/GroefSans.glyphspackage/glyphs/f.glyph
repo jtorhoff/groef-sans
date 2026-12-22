@@ -44,7 +44,7 @@ nodes = (
 );
 }
 );
-width = 396;
+width = 374;
 },
 {
 anchors = (
@@ -86,7 +86,7 @@ nodes = (
 );
 }
 );
-width = 407;
+width = 367;
 }
 );
 unicode = 102;
