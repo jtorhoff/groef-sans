@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Groef Sans specimen</title>
+<style>
+@font-face {
+  font-family: "Groef Sans";
+  src: url("data:font/woff2;base64,{{FONT}}") format("woff2");
+  font-weight: 200 700;
+}
+:root {
+  --green: #0f3b2e;
+  --pink: #f7b5d0;
+  --pale: #edf3f1;
+  --black: #101413;
+  --hot: #df447e;
+  --edge: clamp(20px, 5vw, 80px);
+}
+* { box-sizing: border-box; margin: 0; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  font: 400 16px/1.5 "Groef Sans", sans-serif;
+  color: var(--black);
+  background: var(--pale);
+}
+.band { padding: clamp(56px, 8vw, 120px) var(--edge); }
+h2 { font-size: 28px; line-height: 1.2; font-weight: 600; margin-bottom: clamp(28px, 4vw, 56px); text-wrap: balance; }
+h3 { font-size: 16px; line-height: 1.4; font-weight: 600; }
+
+header {
+  position: relative;
+  overflow: hidden;
+  min-height: min(56vw, 88vh);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 48px;
+  color: var(--green);
+  background: var(--pink);
+}
+header svg { position: absolute; width: 74vw; right: -24vw; bottom: -37vw; }
+header h1 { position: relative; font-size: clamp(72px, 16vw, 290px); line-height: .92; font-weight: 700; margin-left: -.05em; }
+header p { position: relative; max-width: min(25em, 38vw); font-size: clamp(17px, 1.5vw, 22px); line-height: 1.4; }
+
+.weights { color: var(--pale); background: var(--green); }
+.weights ul { list-style: none; padding: 0; }
+.weights li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; column-gap: 32px; }
+.weights .word { font-size: clamp(40px, 8.6vw, 158px); line-height: 1.16; margin-left: -.05em; }
+.weights li span:last-child { color: var(--pink); font-weight: 400; }
+
+.headlines p { text-wrap: balance; }
+.headlines p + p { margin-top: clamp(28px, 4vw, 60px); }
+.xl { font-size: clamp(52px, 12vw, 220px); line-height: .98; margin-left: -.04em; }
+.l { font-size: clamp(38px, 6.6vw, 120px); line-height: 1.05; }
+.m { font-size: clamp(30px, 4.2vw, 76px); line-height: 1.12; }
+
+.text { background: #fff; }
+.size { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 8px 24px; }
+.size + .size { margin-top: clamp(40px, 5vw, 72px); }
+.size h3 { color: var(--green); }
+.size p + p { text-indent: 1.4em; }
+.wide { max-width: 32em; }
+.two { columns: 2 20em; column-gap: 40px; max-width: 76em; }
+.three { columns: 3 19em; column-gap: 36px; max-width: 100em; }
+
+.languages { color: var(--green); background: var(--pink); }
+.languages .list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 44px 48px; }
+.languages .list p { margin-top: 6px; font-size: 19px; line-height: 1.42; }
+
+.glyphs { padding-bottom: 0; }
+.bar { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: 4px; padding: 12px var(--edge); margin: 0 calc(-1 * var(--edge)); background: var(--pale); border: 0; }
+.bar legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.bar input { position: absolute; opacity: 0; }
+.bar span { display: block; padding: 7px 14px; border-radius: 99px; cursor: pointer; }
+.bar label:hover span { background: #d9e5e0; }
+.bar input:checked + span { color: var(--pale); background: var(--green); }
+.bar input:focus-visible + span { outline: 3px solid var(--hot); outline-offset: 2px; }
+.overview { display: grid; grid-template-columns: minmax(0, 1fr) clamp(240px, 25vw, 380px); gap: 48px; align-items: start; }
+.overview section { padding: 20px 0 36px; }
+.count { font-weight: 400; color: #4c645b; margin-left: 4px; }
+.grid { --glyph-weight: 400; display: grid; grid-template-columns: repeat(auto-fill, minmax(60px, 1fr)); gap: 2px; margin-top: 12px; }
+.grid button {
+  height: 72px; padding: 0; border: 0; border-radius: 4px; overflow: hidden;
+  font: inherit; font-weight: var(--weight, 400); font-size: 32px; line-height: 72px;
+  color: inherit; background: #fff; cursor: pointer;
+}
+.grid button:hover { background: var(--pink); }
+.grid button:focus-visible { outline: 3px solid var(--hot); outline-offset: -3px; }
+.grid button[aria-pressed="true"] { color: var(--pink); background: var(--green); }
+svg path { fill: currentColor; }
+.grid svg { display: block; height: 42px; margin: 15px auto; overflow: visible; }
+.blank { display: inline-block; width: 18px; height: 18px; border: 1.5px dashed #7d948b; vertical-align: middle; }
+aside { position: sticky; top: 72px; margin: 20px 0 48px; padding: 24px; border-radius: 6px; color: var(--green); background: var(--pink); }
+#big { height: clamp(180px, 20vw, 290px); display: grid; place-items: center; font-size: clamp(130px, 14vw, 210px); line-height: 1; font-weight: var(--weight, 400); overflow: hidden; }
+#big svg { height: 1.3em; overflow: visible; }
+#big .blank { width: .5em; height: .5em; border-width: 3px; border-color: currentColor; }
+#name { font-size: 20px; font-weight: 600; overflow-wrap: anywhere; }
+
+footer { color: var(--pale); background: var(--green); }
+footer p { max-width: 38em; }
+footer p + p { margin-top: 12px; }
+footer a { color: var(--pink); text-underline-offset: 3px; }
+footer a:focus-visible { outline: 3px solid var(--hot); outline-offset: 3px; }
+
+@media (max-width: 760px) {
+  header.band { min-height: 0; justify-content: flex-start; gap: 28px; padding-bottom: 78vw; }
+  header svg { width: 130vw; right: -45vw; bottom: -65vw; }
+  header p { max-width: 25em; }
+  .size { grid-template-columns: minmax(0, 1fr); }
+  .overview { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .bar span { padding: 6px 10px; }
+  aside { order: 1; position: sticky; top: auto; bottom: 8px; margin: 0 0 8px; padding: 10px 18px; display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 16px; align-items: center; }
+  #big { height: 90px; font-size: 62px; }
+}
+@media print {
+  .bar, aside { display: none; }
+  .overview { display: block; }
+}
+</style>
+</head>
+<body>
+<header class="band">
+  <svg viewBox="-800 -800 1600 1600" aria-hidden="true">
+    <circle r="800" fill="#0f3b2e"/>
+    <g fill="none" stroke="#f7b5d0">{{GROOVES}}</g>
+    <circle r="245" fill="#f7b5d0"/>
+    <circle r="34" fill="#0f3b2e"/>
+  </svg>
+  <h1>Groef<br>Sans</h1>
+  <p>A grotesque with round dots and open spacing, named after the Dutch word for the groove of a record. Six weights and {{COUNT}} glyphs for Latin, Cyrillic and Greek.</p>
+</header>
+<main>
+  <section class="band weights">
+    <h2>Six weights</h2>
+    <ul>
+{{WEIGHTS}}
+    </ul>
+  </section>
+  <section class="band headlines">
+    <h2>Headlines</h2>
+{{HEADLINES}}
+  </section>
+  <section class="band text">
+    <h2>Running text</h2>
+{{SIZES}}
+  </section>
+  <section class="band languages">
+    <h2>One groove, eighteen languages</h2>
+    <div class="list">
+{{LANGUAGES}}
+    </div>
+  </section>
+  <section class="band glyphs">
+    <h2>All {{COUNT}} glyphs</h2>
+    <fieldset class="bar"><legend>Weight</legend>{{PICKER}}</fieldset>
+    <div class="overview">
+      <div>
+{{GLYPHS}}
+      </div>
+      <aside aria-live="polite">
+        <div id="big" aria-hidden="true"></div>
+        <div><p id="name"></p><p id="info"></p></div>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer class="band">
+  <p>Groef Sans is a modified version of <a href="https://github.com/DylanYoungKoto/Stack-Sans">Stack Sans</a> by Koto and Dylan Young. Parts of the Cyrillic, Greek and extended Latin are adapted from <a href="https://github.com/googlefonts/googlesans">Google Sans</a>.</p>
+  <p>Free to use under the <a href="https://openfontlicense.org">SIL Open Font License 1.1</a>.</p>
+</footer>
+<script>
+const overview = document.querySelector('.glyphs');
+const big = document.getElementById('big');
+// How far each weight sits between the lightest and the boldest drawing.
+const position = { 200: 0, 300: .075, 400: .15, 500: .4375, 600: .7125, 700: 1 };
+const numbers = /-?\d+/g;
+let weight = 400;
+let selected;
+
+function drawOutlines(root) {
+  for (const path of root.querySelectorAll('path[data-light]')) {
+    const bold = path.dataset.bold.match(numbers) || [];
+    let i = 0;
+    path.setAttribute('d', path.dataset.light.replace(numbers, (light) =>
+      +light + (bold[i++] - light) * position[weight]));
+  }
+}
+
+function fitOutlines(root) {
+  for (const svg of root.querySelectorAll('svg')) {
+    const box = svg.querySelector('path').getBBox();
+    const middle = box.x + box.width / 2;
+    svg.setAttribute('viewBox', `${middle - 500} -1000 1000 1300`);
+  }
+}
+
+function select(button) {
+  if (selected) selected.setAttribute('aria-pressed', 'false');
+  selected = button;
+  button.setAttribute('aria-pressed', 'true');
+  big.replaceChildren(button.firstElementChild.cloneNode(true));
+  document.getElementById('name').textContent = button.dataset.name;
+  document.getElementById('info').textContent = button.dataset.info;
+}
+
+overview.addEventListener('click', (event) => {
+  const button = event.target.closest('.grid button');
+  if (button) select(button);
+});
+overview.addEventListener('change', (event) => {
+  weight = event.target.value;
+  overview.style.setProperty('--weight', weight);
+  drawOutlines(overview);
+});
+
+drawOutlines(overview);
+fitOutlines(overview);
+select(document.querySelector('[data-name="ampersand"]'));
+</script>
+</body>
+</html>
