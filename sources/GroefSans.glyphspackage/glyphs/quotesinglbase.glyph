@@ -20,7 +20,7 @@ shapes = (
 ref = comma;
 }
 );
-width = 206;
+width = 200;
 }
 );
 unicode = 8218;
