@@ -10,7 +10,7 @@ pos = (0,20);
 ref = bullet;
 }
 );
-width = 228;
+width = 304;
 },
 {
 layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
@@ -20,7 +20,7 @@ pos = (0,20);
 ref = bullet;
 }
 );
-width = 284;
+width = 364;
 }
 );
 }

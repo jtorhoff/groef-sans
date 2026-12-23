@@ -6,23 +6,23 @@ layers = (
 layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
 shapes = (
 {
-pos = (667,0);
+pos = (659,0);
 ref = greaterequal;
 scale = (-1,1);
 }
 );
-width = 663;
+width = 659;
 },
 {
 layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
 shapes = (
 {
-pos = (681,0);
+pos = (659,0);
 ref = greaterequal;
 scale = (-1,1);
 }
 );
-width = 679;
+width = 659;
 }
 );
 unicode = 8804;

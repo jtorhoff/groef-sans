@@ -16,7 +16,7 @@ pos = (474,600);
 },
 {
 name = top;
-pos = (325,560);
+pos = (520,750);
 },
 {
 name = topright;
@@ -84,7 +84,7 @@ pos = (455,600);
 },
 {
 name = top;
-pos = (314,560);
+pos = (532,750);
 },
 {
 name = topright;

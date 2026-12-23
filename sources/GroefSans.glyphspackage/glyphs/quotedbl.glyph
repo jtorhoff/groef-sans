@@ -1,36 +1,56 @@
 {
 color = 10;
 glyphname = quotedbl;
-kernLeft = KO_quotedbl;
-kernRight = KO_quotedbl;
+kernLeft = KO_straightdbl;
+kernRight = KO_straightdbl;
 layers = (
 {
 layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
 shapes = (
 {
-pos = (169,616);
-ref = comma;
+closed = 1;
+nodes = (
+(88,495,l),
+(174,495,l),
+(196,750,l),
+(66,750,l)
+);
 },
 {
-pos = (0,616);
-ref = comma;
+closed = 1;
+nodes = (
+(282,495,l),
+(368,495,l),
+(390,750,l),
+(260,750,l)
+);
 }
 );
-width = 406;
+width = 456;
 },
 {
 layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
 shapes = (
 {
-pos = (96,676);
-ref = comma;
+closed = 1;
+nodes = (
+(68,495,l),
+(102,495,l),
+(112,750,l),
+(58,750,l)
+);
 },
 {
-pos = (0,676);
-ref = comma;
+closed = 1;
+nodes = (
+(200,495,l),
+(234,495,l),
+(244,750,l),
+(190,750,l)
+);
 }
 );
-width = 275;
+width = 302;
 }
 );
 unicode = 34;

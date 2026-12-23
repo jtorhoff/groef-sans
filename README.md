@@ -31,6 +31,8 @@ Groef Sans is maintained by Juri Torhoff. The original Stack Sans was made by [K
 - Ligatures for f and t
 - More currency signs, fractions, spaces and combining marks, and punctuation that lines up with capitals (the `case` feature)
 - Kerning reviewed for every pair of letters within each script
+- Straight quotes for `"` and `'`
+- Clearer at small sizes: more open 5, 6, 9, G and c, more space between dots, a larger bullet, and a tabular 1 with a foot
 
 **Version 1.000**
 

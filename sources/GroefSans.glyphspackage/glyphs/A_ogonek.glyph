@@ -11,7 +11,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (443,0);
+pos = (441,0);
 ref = ogonekcomb;
 }
 );
@@ -24,7 +24,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (399,0);
+pos = (398,0);
 ref = ogonekcomb;
 }
 );

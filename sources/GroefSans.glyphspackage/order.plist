@@ -1277,5 +1277,12 @@ questiondown.case,
 at.case,
 colon.case,
 bullet.case,
-periodcentered.case
+periodcentered.case,
+Ngrave,
+ngrave,
+Macute,
+macute,
+Nhookleft,
+nhookleft,
+verticallinebelowcomb
 )

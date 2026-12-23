@@ -28,6 +28,7 @@ SOURCES = Path(__file__).resolve().parent
 ANGLE = 10
 MIDDLE = 280  # half the x-height: slanting around it keeps letters centred
 TINY = 15  # shorter edges are clipped corners, not strokes
+JOINT = 2  # corners this close together belong to the same joint
 MAX_DOT = 200  # larger circles are letters or symbols, not dots
 
 
@@ -293,6 +294,26 @@ def slant_path(path, edges, slope, stem):
     return result
 
 
+def corners(path):
+    """Indexes of the points where two segments of the path meet."""
+    return [i for i, node in enumerate(path.nodes) if node.type != "offcurve"]
+
+
+def keep_joints(paths, uprights, moved, slope):
+    """Leave corners shared by two paths uncorrected, so they stay together."""
+    for one, path in enumerate(paths):
+        for i in corners(path):
+            x, y = uprights[one][i]
+            shared = any(
+                math.dist(uprights[two][j], (x, y)) <= JOINT
+                for two, other in enumerate(paths)
+                if two != one
+                for j in corners(other)
+            )
+            if shared:
+                moved[one][i] = (x + slope * (y - MIDDLE), y)
+
+
 def slant(font, angle):
     slope = math.tan(math.radians(angle))
     masters = {master.id: master for master in font.masters}
@@ -308,6 +329,7 @@ def slant(font, angle):
         for layer in glyph.layers:
             outlines[glyph.name, layer.layerId] = decompose(font, layer)
 
+    offsets, originals = {}, {}
     for glyph in font.glyphs:
         if is_upright(glyph):
             continue
@@ -323,23 +345,45 @@ def slant(font, angle):
             if turned:
                 # A turned shape would lean the wrong way as a component.
                 layer.shapes = paths
-            new = []
-            for shape in layer.shapes:
-                if isinstance(shape, GSPath):
-                    new.append(slant_path(shape, edges, slope, stems[layer.layerId]))
-                else:
-                    x, y = shape.position
-                    shape.position = (round(x + slope * y), y)
-                    new.append(None)
-            for shape, points in zip(layer.shapes, new):
-                if points is not None:
-                    for node, (x, y) in zip(shape.nodes, points):
-                        node.position = (round(x), round(y))
+            own = [shape for shape in layer.shapes if isinstance(shape, GSPath)]
+            parts = [shape for shape in layer.shapes if isinstance(shape, GSComponent)]
+            uprights = [points_of(path) for path in own]
+            new = [slant_path(p, edges, slope, stems[layer.layerId]) for p in own]
+            keep_joints(own, uprights, new, slope)
+            key = glyph.name, layer.layerId
+            offsets[key] = [(part.name, *part.position) for part in parts]
+            originals[key] = uprights
+            for part in parts:
+                x, y = part.position
+                part.position = (round(x + slope * y), y)
+            for path, points in zip(own, new):
+                for node, (x, y) in zip(path.nodes, points):
+                    node.position = (round(x), round(y))
             for anchor in layer.anchors:
                 x, y = anchor.position
                 # Carets are plain positions along the line.
                 if not anchor.name.startswith("caret"):
                     anchor.position = (round(x + slope * (y - MIDDLE)), y)
+
+
+    # A stroke added to a component follows the corners it shares with it.
+    for glyph in font.glyphs:
+        for layer in glyph.layers:
+            key = glyph.name, layer.layerId
+            own = [shape for shape in layer.shapes if isinstance(shape, GSPath)]
+            for name, dx, dy in offsets.get(key, ()) if own else ():
+                base = font.glyphs[name].layers[layer.layerId]
+                bases = [shape for shape in base.shapes if isinstance(shape, GSPath)]
+                for path, before in zip(own, originals[key]):
+                    for i in corners(path):
+                        for other, old in zip(bases, originals.get((name, key[1]), ())):
+                            for j in corners(other):
+                                if math.dist(old[j] + (dx, dy), before[i]) <= JOINT:
+                                    x, y = other.nodes[j].position
+                                    path.nodes[i].position = (
+                                        round(x + dx + slope * dy),
+                                        round(y + dy),
+                                    )
 
 
 def rename(font, angle):
