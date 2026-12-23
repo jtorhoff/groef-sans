@@ -23,6 +23,13 @@ Groef Sans is maintained by Juri Torhoff. The original Stack Sans was made by [K
 
 ## Changelog
 
+**Version 1.101**
+
+- Straight quotes for `"` and `'`
+- Clearer at small sizes: more open 5, 6, 9, G and c, more space between dots, a larger bullet, and a tabular 1 with a foot
+- Cleaner outlines in Thin, and properly joined arms in the Cyrillic К and Ж
+- Letters for Bambara, Dyula and Yoruba
+
 **Version 1.100**
 
 - Five evenly spaced weights: ExtraLight is now Thin (weight 100) and clearly lighter, Light is lighter too, and the former SemiBold is now Bold (weight 700), replacing the heavier Bold
@@ -31,8 +38,6 @@ Groef Sans is maintained by Juri Torhoff. The original Stack Sans was made by [K
 - Ligatures for f and t
 - More currency signs, fractions, spaces and combining marks, and punctuation that lines up with capitals (the `case` feature)
 - Kerning reviewed for every pair of letters within each script
-- Straight quotes for `"` and `'`
-- Clearer at small sizes: more open 5, 6, 9, G and c, more space between dots, a larger bullet, and a tabular 1 with a foot
 
 **Version 1.000**
 
