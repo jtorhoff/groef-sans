@@ -1,35 +1,36 @@
 {
 color = 10;
 glyphname = Upsilontonos;
+kernLeft = KO_GRK_Upsilontonos;
 kernRight = KO_Y;
 layers = (
 {
 layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
 shapes = (
 {
-pos = (240,0);
+pos = (218,0);
 ref = Upsilon;
 },
 {
-pos = (-20,0);
+pos = (-19,0);
 ref = tonos.case;
 }
 );
-width = 896;
+width = 860;
 },
 {
 layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
 shapes = (
 {
-pos = (164,0);
+pos = (134,0);
 ref = Upsilon;
 },
 {
-pos = (-18,0);
+pos = (-17,0);
 ref = tonos.case;
 }
 );
-width = 771;
+width = 721;
 }
 );
 unicode = 910;

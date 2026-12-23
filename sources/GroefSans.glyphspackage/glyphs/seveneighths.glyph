@@ -11,15 +11,15 @@ pos = (8,0);
 ref = seven.numr;
 },
 {
-pos = (264,0);
+pos = (265,0);
 ref = fraction;
 },
 {
-pos = (373,0);
+pos = (376,0);
 ref = eight.dnom;
 }
 );
-width = 725;
+width = 731;
 },
 {
 layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
@@ -29,15 +29,15 @@ pos = (8,0);
 ref = seven.numr;
 },
 {
-pos = (266,0);
+pos = (267,0);
 ref = fraction;
 },
 {
-pos = (385,0);
+pos = (390,0);
 ref = eight.dnom;
 }
 );
-width = 746;
+width = 754;
 }
 );
 unicode = 8542;

@@ -11,7 +11,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (120,140);
+pos = (131,140);
 ref = circumflexcomb_tildecomb;
 }
 );
@@ -24,7 +24,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (159,140);
+pos = (175,140);
 ref = circumflexcomb_tildecomb;
 }
 );

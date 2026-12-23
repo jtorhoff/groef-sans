@@ -7,29 +7,29 @@ layers = (
 layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
 shapes = (
 {
-pos = (245,0);
+pos = (221,0);
 ref = Epsilon;
 },
 {
-pos = (-20,0);
+pos = (-19,0);
 ref = oxia.case;
 }
 );
-width = 860;
+width = 836;
 },
 {
 layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
 shapes = (
 {
-pos = (161,0);
+pos = (127,0);
 ref = Epsilon;
 },
 {
-pos = (-18,0);
+pos = (-17,0);
 ref = oxia.case;
 }
 );
-width = 776;
+width = 742;
 }
 );
 unicode = 8137;

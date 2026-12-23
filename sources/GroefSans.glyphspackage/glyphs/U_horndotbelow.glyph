@@ -1,7 +1,7 @@
 {
 color = 10;
 glyphname = Uhorndotbelow;
-kernLeft = KO_LAT_U;
+kernLeft = KO_U;
 kernRight = KO_LAT_Uhorn;
 layers = (
 {
@@ -11,11 +11,11 @@ shapes = (
 ref = Uhorn;
 },
 {
-pos = (290,0);
+pos = (283,0);
 ref = dotbelowcomb;
 }
 );
-width = 794;
+width = 772;
 },
 {
 layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
@@ -24,11 +24,11 @@ shapes = (
 ref = Uhorn;
 },
 {
-pos = (267,0);
+pos = (258,0);
 ref = dotbelowcomb;
 }
 );
-width = 717;
+width = 686;
 }
 );
 unicode = 7920;

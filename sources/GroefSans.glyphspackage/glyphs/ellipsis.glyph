@@ -19,7 +19,7 @@ ref = period;
 ref = period;
 }
 );
-width = 713;
+width = 698;
 },
 {
 layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
@@ -36,24 +36,7 @@ ref = period;
 ref = period;
 }
 );
-width = 661;
-},
-{
-associatedMasterId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
-layerId = "A1AB85E7-9AD7-45DA-BAB0-F8258413E05C";
-name = "1 Sep 25 at 16:37";
-shapes = (
-{
-ref = period;
-},
-{
-ref = period;
-},
-{
-ref = period;
-}
-);
-width = 243;
+width = 640;
 }
 );
 metricLeft = period;

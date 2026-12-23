@@ -20,7 +20,7 @@ FONTS = DOCS.parent / "fonts" / "ttf"
 WIDTH, HEIGHT, MARGIN = 1813, 1020, 70
 GREEN, PINK, PALE = "#0F3B2E", "#F7B5D0", "#EDF3F1"
 BLACK, HOT_PINK = "#101413", "#DF447E"
-WEIGHTS = ["ExtraLight", "Light", "Regular", "Medium", "SemiBold", "Bold"]
+WEIGHTS = ["Thin", "Light", "Regular", "Medium", "Bold"]
 
 
 class Font:
@@ -126,8 +126,8 @@ def weights():
     surface, canvas = new_canvas(GREEN)
     label = Font("Regular")
     for i, weight in enumerate(WEIGHTS):
-        y = 165 + 157 * i
-        fill(canvas, Font(weight).path("Platenspeler", MARGIN, y, 158), PALE)
+        y = 175 + 187 * i
+        fill(canvas, Font(weight).path("Platenspeler", MARGIN, y, 180), PALE)
         x = WIDTH - MARGIN - label.width(weight, 40)
         fill(canvas, label.path(weight, x, y, 40), PINK)
     return surface

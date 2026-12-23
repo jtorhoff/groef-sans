@@ -1,19 +1,6 @@
 # Groef Sans
 
-[![][Fontspector]](https://googlefonts.github.io/googlefonts-project-template/fontspector/fontspector-report.html)
-[![][OpenType]](https://googlefonts.github.io/googlefonts-project-template/fontspector/fontspector-report.html)
-[![][Universal]](https://googlefonts.github.io/googlefonts-project-template/fontspector/fontspector-report.html)
-[![][Google Fonts]](https://googlefonts.github.io/googlefonts-project-template/fontspector/fontspector-report.html)
-[![][Glyphset]](https://googlefonts.github.io/googlefonts-project-template/fontspector/fontspector-report.html)
-
-[Fontspector]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FFontspectorQA.json
-[OpenType]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FOpentypeSpecificationChecks.json
-[Universal]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FUniversalProfileChecks.json
-[Google Fonts]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FFontFileChecks.json
-[Outline Correctness]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FOutlineCorrectnessChecks.json
-[Glyphset]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FGlyphsetChecks.json
-
-Groef Sans is a grotesque sans serif with round dots, open spacing and six weights from ExtraLight to Bold, each with an italic. The name is Dutch for "groove", as in the groove of a record.
+Groef Sans is a grotesque sans serif with round dots, open spacing and five weights from Thin to Bold, each with an italic. The name is Dutch for "groove", as in the groove of a record.
 
 It is a modified version of [Stack Sans](https://github.com/DylanYoungKoto/Stack-Sans), designed by Koto and Dylan Young.
 
@@ -30,20 +17,24 @@ The italics are derived from the upright letters. After changing the upright sou
 ![Sample Image](documentation/groefsans05.jpg)
 ![Sample Image](documentation/groefsans06.jpg)
 
-## About
+## Credits
 
-Koto is a brand and digital agency with studios in Berlin, London, Los Angeles, New York, and Sydney. We bring optimism, craft and rigor to every brief; collaborating with today’s most impactful companies and the founders defining a better tomorrow to unlock the true potential of their brands. Founded in 2015 by Caroline Matthews (COO), James Greenfield (CEO), and Jowey Roden (CCO), we have shaped some of the world's leading brands, including Airbnb, Amazon Music, Discord, Fiverr, Glassdoor, Pleo, Qonto, Skyscanner, Sonos, Uber Eats, Venmo, and WhatsApp.
-
-[Koto Website](https://koto.studio/)
+Groef Sans is maintained by Juri Torhoff. The original Stack Sans was made by [Koto](https://koto.studio/) and Dylan Young; neither is involved in or endorses this modified version.
 
 ## Changelog
 
-When you update your font (new version or new release), please report all notable changes here, with a date.
-[Font Versioning](https://github.com/googlefonts/gf-docs/tree/main/Spec#font-versioning) is based on semver.
+**Version 1.100**
 
-**03 October 2025. Version 1.000**
+- Five evenly spaced weights: ExtraLight is now Thin (weight 100) and clearly lighter, Light is lighter too, and the former SemiBold is now Bold (weight 700), replacing the heavier Bold
+- Italics for all weights
+- Cyrillic, Greek and Vietnamese
+- Ligatures for f and t
+- More currency signs, fractions, spaces and combining marks, and punctuation that lines up with capitals (the `case` feature)
+- Kerning reviewed for every pair of letters within each script
 
-- First release / 4 masters / 12 styles
+**Version 1.000**
+
+- Stack Sans, on which Groef Sans is based
 
 ## License
 

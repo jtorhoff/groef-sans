@@ -1,0 +1,27 @@
+{
+glyphname = guillemetright.case;
+kernLeft = KO_guillemetright;
+kernRight = KO_guillemetright;
+layers = (
+{
+layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
+shapes = (
+{
+pos = (0,73);
+ref = guillemetright;
+}
+);
+width = 440;
+},
+{
+layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
+shapes = (
+{
+pos = (0,73);
+ref = guillemetright;
+}
+);
+width = 591;
+}
+);
+}

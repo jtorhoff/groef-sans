@@ -6,4 +6,4 @@
 # Name or Organization <email address>
 
 Koto Studio <dylan@koto.studio>
-
+Juri Torhoff (Groef Sans, the modified version)

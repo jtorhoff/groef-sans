@@ -29,12 +29,11 @@ WEBFONT = FONTS / "webfonts" / "GroefSans[wght].woff2"
 ITALIC_WEBFONT = FONTS / "webfonts" / "GroefSans-Italic[wght].woff2"
 
 WEIGHTS = [
-    (200, "ExtraLight", "Platenspeler", "nl"),
+    (100, "Thin", "Platenspeler", "nl"),
     (300, "Light", "Gramofon", "pl"),
     (400, "Regular", "Проигрыватель", "ru"),
     (500, "Medium", "Plattenspieler", "de"),
-    (600, "SemiBold", "Πικάπ", "el"),
-    (700, "Bold", "Tourne-disque", "fr"),
+    (700, "Bold", "Πικάπ", "el"),
 ]
 
 # (language, weight, size class, text); "italic" in the class sets it in italic
@@ -42,9 +41,9 @@ HEADLINES = [
     ("en", 700, "xl", "Side A starts quietly"),
     ("en", 300, "l", "First pressing, fifty copies, all gone by Friday afternoon"),
     ("en", 700, "l italic", "Quiet please, the needle is down"),
-    ("nl", 600, "l", "Jij & ik op 45 toeren"),
+    ("nl", 500, "l", "Jij & ik op 45 toeren"),
     ("ru", 500, "m", "Тише, пластинка крутится"),
-    ("el", 200, "m", "Ο δίσκος γυρίζει ακόμα"),
+    ("el", 100, "m", "Ο δίσκος γυρίζει ακόμα"),
     ("vi", 700, "m", "Thả kim xuống và lắng nghe"),
     ("en", 400, "m italic", "Lift the arm, flip it over, begin again"),
 ]
@@ -149,7 +148,7 @@ def group_of(name, char):
         return "Latin capitals"
     if category[0] == "L":
         return "Latin lowercase"
-    if category[0] in "PZ":
+    if category[0] in "PZC":
         return "Punctuation"
     return "Arrows and symbols"
 
@@ -157,7 +156,7 @@ def group_of(name, char):
 def outline(font, name):
     """The glyph as SVG paths in the lightest and boldest weight."""
     paths = []
-    for weight in (200, 700):
+    for weight in (100, 700):
         glyphs = font.getGlyphSet(location={"wght": weight})
         pen = SVGPathPen(glyphs, ntos=lambda value: str(round(value)))
         # Explicit commands keep the two paths point for point comparable.
@@ -187,7 +186,7 @@ def glyph_cells(font, italic):
         if char is None and name in alternates:
             text, feature, language = alternates[name]
         group = group_of(name, char or (text if not (feature or language) else None))
-        blank = char is not None and unicodedata.category(char)[0] == "Z"
+        blank = char is not None and unicodedata.category(char)[0] in "ZC"
         drawn = not blank and (
             text is None or (char and unicodedata.category(char) == "Mn")
         )

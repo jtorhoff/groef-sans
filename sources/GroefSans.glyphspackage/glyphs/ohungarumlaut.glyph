@@ -11,11 +11,11 @@ shapes = (
 ref = o;
 },
 {
-pos = (153,0);
+pos = (159,0);
 ref = hungarumlautcomb;
 }
 );
-width = 650;
+width = 653;
 },
 {
 layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
@@ -24,11 +24,11 @@ shapes = (
 ref = o;
 },
 {
-pos = (175,0);
+pos = (184,0);
 ref = hungarumlautcomb;
 }
 );
-width = 661;
+width = 665;
 }
 );
 unicode = 337;

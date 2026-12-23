@@ -10,7 +10,7 @@ pos = (8,0);
 ref = cedillacomb;
 }
 );
-width = 341;
+width = 328;
 },
 {
 layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
@@ -20,7 +20,7 @@ pos = (8,0);
 ref = cedillacomb;
 }
 );
-width = 297;
+width = 279;
 }
 );
 unicode = 184;

@@ -1,0 +1,44 @@
+{
+glyphname = commaabovecomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (79,560);
+},
+{
+name = top;
+pos = (79,815);
+}
+);
+layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
+shapes = (
+{
+ref = psili;
+}
+);
+width = 245;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (120,560);
+},
+{
+name = top;
+pos = (120,829);
+}
+);
+layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
+shapes = (
+{
+ref = psili;
+}
+);
+width = 257;
+}
+);
+unicode = 787;
+}

@@ -11,7 +11,7 @@ shapes = (
 ref = "Ie-cy";
 },
 {
-pos = (129,140);
+pos = (146,140);
 ref = gravecomb;
 }
 );
@@ -24,7 +24,7 @@ shapes = (
 ref = "Ie-cy";
 },
 {
-pos = (190,140);
+pos = (214,140);
 ref = gravecomb;
 }
 );

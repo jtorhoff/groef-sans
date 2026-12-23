@@ -11,7 +11,7 @@ shapes = (
 ref = a;
 }
 );
-width = 606;
+width = 598;
 },
 {
 layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
@@ -20,7 +20,7 @@ shapes = (
 ref = a;
 }
 );
-width = 577;
+width = 565;
 }
 );
 unicode = 1072;

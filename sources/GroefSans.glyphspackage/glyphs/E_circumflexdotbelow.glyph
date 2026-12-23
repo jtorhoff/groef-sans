@@ -15,7 +15,7 @@ pos = (220,0);
 ref = dotbelowcomb;
 },
 {
-pos = (122,140);
+pos = (130,140);
 ref = circumflexcomb;
 }
 );
@@ -32,7 +32,7 @@ pos = (219,0);
 ref = dotbelowcomb;
 },
 {
-pos = (150,140);
+pos = (161,140);
 ref = circumflexcomb;
 }
 );

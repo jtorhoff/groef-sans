@@ -11,15 +11,15 @@ shapes = (
 ref = alpha;
 },
 {
-pos = (24,0);
+pos = (36,0);
 ref = dasiavaria;
 },
 {
-pos = (129,0);
+pos = (135,0);
 ref = ypogegrammeni;
 }
 );
-width = 736;
+width = 729;
 },
 {
 layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
@@ -28,15 +28,15 @@ shapes = (
 ref = alpha;
 },
 {
-pos = (66,0);
+pos = (83,0);
 ref = dasiavaria;
 },
 {
-pos = (149,0);
+pos = (157,0);
 ref = ypogegrammeni;
 }
 );
-width = 710;
+width = 700;
 }
 );
 unicode = 8067;

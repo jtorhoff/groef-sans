@@ -12,5 +12,6 @@ log() { echo -e "\n➡️  $1\n"; }
 # --- Build ---
 log "Building Groef Sans..."
 gftools builder sources/config.yaml
+python sources/trim_instances.py
 
 log "✅ Build complete!"

@@ -11,11 +11,11 @@ shapes = (
 ref = upsilon;
 },
 {
-pos = (103,0);
+pos = (112,0);
 ref = brevecomb;
 }
 );
-width = 616;
+width = 604;
 },
 {
 layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
@@ -24,11 +24,11 @@ shapes = (
 ref = upsilon;
 },
 {
-pos = (134,0);
+pos = (146,0);
 ref = brevecomb;
 }
 );
-width = 575;
+width = 559;
 }
 );
 unicode = 8160;

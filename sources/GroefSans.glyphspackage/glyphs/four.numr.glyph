@@ -10,7 +10,7 @@ pos = (0,350);
 ref = four.dnom;
 }
 );
-width = 328;
+width = 326;
 },
 {
 layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
@@ -20,7 +20,7 @@ pos = (0,350);
 ref = four.dnom;
 }
 );
-width = 321;
+width = 318;
 }
 );
 metricRight = four.dnom;

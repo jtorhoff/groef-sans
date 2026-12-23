@@ -7,37 +7,37 @@ layers = (
 layerId = "70D15AE9-D38C-43AF-B37D-5B18830B62EE";
 shapes = (
 {
-pos = (208,0);
+pos = (202,0);
 ref = Eta;
 },
 {
-pos = (-20,0);
+pos = (-19,0);
 ref = dasia.case;
 },
 {
-pos = (537,0);
+pos = (388,0);
 ref = ypogegrammeni;
 }
 );
-width = 909;
+width = 900;
 },
 {
 layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
 shapes = (
 {
-pos = (186,0);
+pos = (177,0);
 ref = Eta;
 },
 {
-pos = (-18,0);
+pos = (-17,0);
 ref = dasia.case;
 },
 {
-pos = (519,0);
+pos = (385,0);
 ref = ypogegrammeni;
 }
 );
-width = 876;
+width = 863;
 }
 );
 unicode = 8089;

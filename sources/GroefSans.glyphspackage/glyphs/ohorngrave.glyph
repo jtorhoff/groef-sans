@@ -1,7 +1,7 @@
 {
 color = 10;
 glyphname = ohorngrave;
-kernLeft = KO_LAT_o;
+kernLeft = KO_o;
 kernRight = KO_LAT_ohorn;
 layers = (
 {
@@ -11,7 +11,7 @@ shapes = (
 ref = ohorn;
 },
 {
-pos = (146,0);
+pos = (165,0);
 ref = gravecomb;
 }
 );
@@ -24,7 +24,7 @@ shapes = (
 ref = ohorn;
 },
 {
-pos = (212,0);
+pos = (238,0);
 ref = gravecomb;
 }
 );

@@ -11,7 +11,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (116,140);
+pos = (120,140);
 ref = dieresiscomb;
 }
 );
@@ -24,7 +24,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (131,140);
+pos = (137,140);
 ref = dieresiscomb;
 }
 );

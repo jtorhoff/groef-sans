@@ -11,11 +11,11 @@ shapes = (
 ref = Aring;
 },
 {
-pos = (279,337);
+pos = (268,331);
 ref = acutecomb;
 }
 );
-width = 695;
+width = 687;
 },
 {
 layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
@@ -24,11 +24,11 @@ shapes = (
 ref = Aring;
 },
 {
-pos = (241,316);
+pos = (226,308);
 ref = acutecomb;
 }
 );
-width = 666;
+width = 654;
 }
 );
 unicode = 506;

@@ -15,7 +15,7 @@ pos = (241,140);
 ref = acutecomb;
 }
 );
-width = 670;
+width = 671;
 },
 {
 layerId = "B0101270-E9E4-4119-BDB6-6DA172BA76B6";
@@ -28,7 +28,7 @@ pos = (240,140);
 ref = acutecomb;
 }
 );
-width = 675;
+width = 677;
 }
 );
 unicode = 340;
